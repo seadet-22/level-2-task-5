@@ -1,0 +1,35 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+   int bal;
+   char qiymet;
+
+
+   cout << "Tələbənin imtahan balını daxil edin (0-100): ";
+   cin >> bal;
+
+
+   if (bal >= 0 && bal <= 50) {
+       qiymet = 'F';
+   } else if (bal <= 60) {
+       qiymet = 'E';
+   } else if (bal <= 70) {
+       qiymet = 'D';
+   } else if (bal <= 80) {
+       qiymet = 'C';
+       } else if (bal <= 90) {
+       qiymet = 'B';
+   } else if (bal <= 100) {
+      qiymet = 'A';
+   } else {
+       cout << "Yanlış bal daxil etdiniz!" << endl;
+       return 0;
+   }
+
+
+   cout << "Tələbənin qiyməti: " << qiymet << endl;
+
+   return 0;
+}
+
